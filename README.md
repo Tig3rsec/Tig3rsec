@@ -110,26 +110,31 @@ func main() {
 
 <h2 align="center">Intelligence</h2>
 
+<!-- GitHub trophies -->
 <div align="center">
-
-<img src="https://trophy.ryglcloud.net/?username=Tig3rsec&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=12" width="100%" alt="GitHub Trophies">
-
+  <img src="https://trophy.ryglcloud.net/?username=Tig3rsec&theme=darkhub&no-frame=true&no-bg=true&column=4&margin-w=10&margin-h=10" width="100%" alt="GitHub Trophies">
 </div>
 
-<table>
+<!-- Core statistics: balanced two-column row -->
+<table align="center" width="100%">
   <tr>
-    <td width="50%" align="center" valign="middle"><img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Tig3rsec&layout=compact&color=0b0b0c&title_color=a3121f&text_color=d6d6d8&icon_color=a3121f&bg_color=0b0b0c&hide_border=true" alt="Top languages"></td>
-    <td width="50%" align="center" valign="middle"><img width="100%" src="https://github-stats-extended.vercel.app/api?username=Tig3rsec&show_icons=true&hide_border=true&bg_color=0b0b0c&title_color=a3121f&icon_color=a3121f&text_color=d6d6d8" alt="GitHub stats"></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center"><img width="70%" src="https://streak-stats.demolab.com?user=Tig3rsec&hide_border=true&background=0b0b0c&ring=a3121f&fire=a3121f&stroke=55575a&currStreakNum=d6d6d8&sideNums=d6d6d8&currStreakLabel=a3121f&sideLabels=8a8c8e&dates=55575a" alt="GitHub streak"></td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://github-stats-extended.vercel.app/api?username=Tig3rsec&show_icons=true&hide_border=true&bg_color=0b0b0c&title_color=a3121f&icon_color=a3121f&text_color=d6d6d8" width="100%" height="180" alt="GitHub Statistics">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Tig3rsec&layout=compact&color=0b0b0c&title_color=a3121f&text_color=d6d6d8&icon_color=a3121f&bg_color=0b0b0c&hide_border=true" width="100%" height="180" alt="Top Languages">
+    </td>
   </tr>
 </table>
 
+<!-- Streak centered on its own row -->
 <div align="center">
+  <img src="https://streak-stats.demolab.com?user=Tig3rsec&hide_border=true&background=0b0b0c&ring=a3121f&fire=a3121f&stroke=55575a&currStreakNum=d6d6d8&sideNums=d6d6d8&currStreakLabel=a3121f&sideLabels=8a8c8e&dates=55575a" width="72%" alt="GitHub Contribution Streak">
+</div>
 
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Tig3rsec&bg_color=0b0b0c&color=d6d6d8&line=a3121f&point=d6d6d8&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Contribution Graph">
-
+<!-- Full-width contribution graph -->
+<div align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Tig3rsec&bg_color=0b0b0c&color=d6d6d8&line=a3121f&point=d6d6d8&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Contribution Graph">
 </div>
 
 **Hack ethically. Report responsibly.**
