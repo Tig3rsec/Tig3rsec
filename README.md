@@ -127,11 +127,13 @@ func main() {
   <img src="https://streak-stats.demolab.com?user=Tig3rsec&hide_border=true&background=0b0b0c&ring=a3121f&fire=a3121f&stroke=55575a&currStreakNum=d6d6d8&sideNums=d6d6d8&currStreakLabel=a3121f&sideLabels=8a8c8e&dates=55575a" width="72%" alt="GitHub Contribution Streak">
 </div>
 
-**Hack ethically. Report responsibly.**
+<div align="center">
+  <strong>Hack ethically. Report responsibly.</strong>
+</div>
 
 <!-- GitHub trophies -->
 <div align="center">
-  <img src="https://trophy.ryglcloud.net/?username=Tig3rsec&theme=darkhub&no-frame=true&no-bg=true&column=4&margin-w=10&margin-h=10" width="100%" alt="GitHub Trophies">
+  <img src="https://trophy.ryglcloud.net/?username=Tig3rsec&theme=darkhub&no-frame=true&no-bg=true&column=4&margin-w=6&margin-h=6" width="65%" alt="GitHub Trophies">
 </div>
 
 </div>
