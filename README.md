@@ -133,7 +133,7 @@ func main() {
 
 <!-- GitHub trophies -->
 <div align="center">
-  <img src="https://trophy.ryglcloud.net/?username=Tig3rsec&theme=darkhub&no-frame=true&no-bg=true&column=4&margin-w=6&margin-h=6" width="65%" alt="GitHub Trophies">
+  <img src="https://trophy.ryglcloud.net/?username=Tig3rsec&theme=darkhub&no-frame=true&no-bg=true&column=6&margin-w=4&margin-h=4" width="85%" alt="GitHub Trophies">
 </div>
 
 </div>
