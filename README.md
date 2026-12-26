@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" width="100%" alt="Tig3rsec">
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=22&pause=1000&color=A3121F&center=true&vCenter=true&width=700&lines=Cybersecurity+Analyst;Ethical+Hacker;Bug+Bounty+Hunter+%7C+Security+Researcher;Anon+by+day.+Ghost+by+night." alt="Cybersecurity analyst, ethical hacker, bug bounty hunter">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=A3121F&center=true&vCenter=true&width=700&lines=Cybersecurity+Analyst;Ethical+Hacker;Bug+Bounty+Hunter+%7C+Security+Researcher;Anon+by+day.+Ghost+by+night." alt="Cybersecurity analyst, ethical hacker, bug bounty hunter">
 
 ![Views](https://komarev.com/ghpvc/?username=Tig3rsec&color=6e0b14&style=for-the-badge&label=VISITORS)
 [![Followers](https://img.shields.io/github/followers/Tig3rsec?style=for-the-badge&color=161618&labelColor=6e0b14)](https://github.com/Tig3rsec)
