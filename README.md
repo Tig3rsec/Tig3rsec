@@ -110,11 +110,6 @@ func main() {
 
 <h2 align="center">Intelligence</h2>
 
-<!-- GitHub trophies -->
-<div align="center">
-  <img src="https://trophy.ryglcloud.net/?username=Tig3rsec&theme=darkhub&no-frame=true&no-bg=true&column=4&margin-w=10&margin-h=10" width="100%" alt="GitHub Trophies">
-</div>
-
 <!-- Core statistics: balanced two-column row -->
 <table align="center" width="100%">
   <tr>
@@ -132,11 +127,11 @@ func main() {
   <img src="https://streak-stats.demolab.com?user=Tig3rsec&hide_border=true&background=0b0b0c&ring=a3121f&fire=a3121f&stroke=55575a&currStreakNum=d6d6d8&sideNums=d6d6d8&currStreakLabel=a3121f&sideLabels=8a8c8e&dates=55575a" width="72%" alt="GitHub Contribution Streak">
 </div>
 
-<!-- Full-width contribution graph -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Tig3rsec&bg_color=0b0b0c&color=d6d6d8&line=a3121f&point=d6d6d8&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Contribution Graph">
-</div>
-
 **Hack ethically. Report responsibly.**
+
+<!-- GitHub trophies -->
+<div align="center">
+  <img src="https://trophy.ryglcloud.net/?username=Tig3rsec&theme=darkhub&no-frame=true&no-bg=true&column=4&margin-w=10&margin-h=10" width="100%" alt="GitHub Trophies">
+</div>
 
 </div>
