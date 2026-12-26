@@ -44,64 +44,21 @@ func main() {
 
 <h2 align="center">Skill Map</h2>
 
-```mermaid
-graph TB
-    classDef default fill:#0b0b0c,stroke:#a3121f,color:#d6d6d8,stroke-width:2px,font-size:14px
-    classDef category fill:#161618,stroke:#a3121f,color:#d6d6d8,stroke-width:3px,font-size:16px
-    classDef root fill:#6e0b14,stroke:#d6d6d8,color:#ffffff,stroke-width:4px,font-size:18px
+<div align="center">
 
-    Root(("Skills"))
-    Root === A0["Programming"]
-    A0 --> B00["Core"]
-    B00 --> L1[".py"]
-    B00 --> L2[".go"]
-    B00 --> L3[".c / .cpp"]
-    B00 --> L4[".java"]
-    B00 --> L5[".rust"]
-    B00 --> L6[".sh"]
-    B00 --> L7[".ps1"]
-    B00 --> L8["regex"]
-    A0 --> B01["Web"]
-    B01 --> L9[".js"]
-    B01 --> L10[".html"]
-    B01 --> L11[".css"]
-    B01 --> L12[".md"]
-    Root === A1["Security"]
-    A1 --> B10["Testing"]
-    B10 --> L13["Burp Suite"]
-    B10 --> L14["Metasploit"]
-    B10 --> L15["Wireshark"]
-    B10 --> L16["Ghidra"]
-    B10 --> L17["OWASP ZAP"]
-    B10 --> L18["Postman"]
-    B10 --> L19["Selenium"]
-    A1 --> B11["Defence"]
-    B11 --> L20["Trivy"]
-    B11 --> L21["Falco"]
-    B11 --> L22["MISP"]
-    B11 --> L23["ELK Stack"]
-    B11 --> L24["Grafana"]
-    A1 --> B12["Environment"]
-    B12 --> L25["Kali Linux"]
-    B12 --> L26["Linux"]
-    B12 --> L27["Windows"]
-    B12 --> L28["Android"]
-    B12 --> L29["Docker"]
-    B12 --> L30["Kubernetes"]
-    B12 --> L31["AWS"]
-    B12 --> L32["Azure"]
-    B12 --> L33["Git"]
-    B12 --> L34["GitHub"]
-    B12 --> L35["GitLab"]
-    B12 --> L36["VS Code"]
-    Root === A2["Bug Bounty"]
-    A2 --> B20["Platforms"]
-    B20 --> L37["HackerOne"]
-    B20 --> L38["Bugcrowd"]
-    B20 --> L39["Intigriti"]
-    class Root root
-    class A0,B00,B01,A1,B10,B11,B12,A2,B20 category
-```
+### Programming
+<img src="https://skillicons.dev/icons?i=python,go,c,cpp,java,rust,bash,powershell,js,html,css,markdown&perline=6" alt="Programming skills">
+
+### Security & Analysis
+<img src="https://skillicons.dev/icons?i=kali,linux,docker,postman,selenium&perline=6" alt="Security and analysis tools">
+
+### Cloud, DevOps & Platforms
+<img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,git,github,gitlab,vscode,windows,android&perline=6" alt="Cloud, DevOps and platforms">
+
+### Security Toolkit
+<img src="https://skillicons.dev/icons?i=github,bash,python,linux&perline=6" alt="Security toolkit">
+
+</div>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -152,15 +109,14 @@ graph TB
 | Security | **Pentest / OSINT Dashboard** | Eight modules, from vulnerability scanning to SSL checks |
 | AI and web | [**Nexus Mail**](https://nexus-mailai.lovable.app/auth) | AI mail assistant |
 | AI and web | **Nutri Coach AI** | Nutrition coach with chat and voice agent |
-| AI and web | **AIOS** | Pitched at the SEVA FIRST Innovation Challenge 2026 |
 | Web | [**GoBus**](https://github.com/Tig3rsec/route-comrade-now) | Live bus tracking |
 | Education | **Legends of Lore** | Gamified TNPSC preparation with an AI quiz engine |
 | Research | **ANNFN** | Adversarial Neutrosophic Neuro-Fuzzy Networks proposal |
 
 <div align="center">
 
-<a href="https://github.com/Tig3rsec/JS-Scan"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Tig3rsec&repo=JS-Scan&color=0b0b0c&title_color=a3121f&text_color=d6d6d8&icon_color=a3121f&bg_color=0b0b0c&hide_border=true" alt="JS-Scan"></a> <a href="https://github.com/Tig3rsec/Monitor-X"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Tig3rsec&repo=Monitor-X&color=0b0b0c&title_color=a3121f&text_color=d6d6d8&icon_color=a3121f&bg_color=0b0b0c&hide_border=true" alt="Monitor-X"></a>
-<a href="https://github.com/Tig3rsec/ayalzz"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Tig3rsec&repo=ayalzz&color=0b0b0c&title_color=a3121f&text_color=d6d6d8&icon_color=a3121f&bg_color=0b0b0c&hide_border=true" alt="ayalzz"></a> <a href="https://github.com/Tig3rsec/route-comrade-now"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Tig3rsec&repo=route-comrade-now&color=0b0b0c&title_color=a3121f&text_color=d6d6d8&icon_color=a3121f&bg_color=0b0b0c&hide_border=true" alt="route-comrade-now"></a>
+<a href="https://github.com/Tig3rsec/JS-Scan"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Tig3rsec&repo=JS-Scan&color=0b0b0c&title_color=a3121f&text_color=d6d6d8&icon_color=a3121f&bg_color=0b0b0c&hide_border=true" alt="JS-Scan"></a> <a href="https://github.com/Tig3rsec/Monitor-X"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Tig3rsec&repo=Monitor-X&color=0b0b0c&title_color=a3121f&text_color=d6d6d8&icon_color=a3121f&bg_color=0b0b0c&hide_border=true" alt="Monitor-X"></a>
+<a href="https://github.com/Tig3rsec/ayalzz"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Tig3rsec&repo=ayalzz&color=0b0b0c&title_color=a3121f&text_color=d6d6d8&icon_color=a3121f&bg_color=0b0b0c&hide_border=true" alt="ayalzz"></a> <a href="https://github.com/Tig3rsec/route-comrade-now"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Tig3rsec&repo=route-comrade-now&color=0b0b0c&title_color=a3121f&text_color=d6d6d8&icon_color=a3121f&bg_color=0b0b0c&hide_border=true" alt="route-comrade-now"></a>
 
 </div>
 
@@ -172,8 +128,8 @@ graph TB
 
 <img src="https://github-profile-trophy.vercel.app/?username=Tig3rsec&theme=onestar&no-frame=true&column=6&margin-w=10" alt="GitHub trophies">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tig3rsec&layout=compact&color=0b0b0c&title_color=a3121f&text_color=d6d6d8&icon_color=a3121f&bg_color=0b0b0c&hide_border=true" alt="Top languages">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Tig3rsec&show_icons=true&hide_border=true&bg_color=0b0b0c&title_color=a3121f&icon_color=a3121f&text_color=d6d6d8" alt="GitHub stats">
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Tig3rsec&layout=compact&color=0b0b0c&title_color=a3121f&text_color=d6d6d8&icon_color=a3121f&bg_color=0b0b0c&hide_border=true" alt="Top languages">
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=Tig3rsec&show_icons=true&hide_border=true&bg_color=0b0b0c&title_color=a3121f&icon_color=a3121f&text_color=d6d6d8" alt="GitHub stats">
 <img height="170" src="https://streak-stats.demolab.com?user=Tig3rsec&hide_border=true&background=0b0b0c&ring=a3121f&fire=a3121f&stroke=55575a&currStreakNum=d6d6d8&sideNums=d6d6d8&currStreakLabel=a3121f&sideLabels=8a8c8e&dates=55575a" alt="GitHub streak">
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tig3rsec&bg_color=0b0b0c&color=d6d6d8&line=a3121f&point=d6d6d8&area=true&area_color=6e0b14&hide_border=true" alt="Contribution graph">
