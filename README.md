@@ -72,20 +72,15 @@ func main() {
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-<h2 align="center">Best Work</h2>
-
-| Project | What it does |
-| :-- | :-- |
-| [**JS-Scan**](https://github.com/Tig3rsec/JS-Scan) ([live](https://tig3rsec.github.io/JS-Scan/js-scan.html)) | JavaScript recon that extracts endpoints, secrets and cloud references, with AI triage reports |
-| [**Monitor-X**](https://github.com/Tig3rsec/Monitor-X) | Windows security monitoring desktop app with AI threat detection (Python, PyQt5) |
-| **CALIBRE** | Guard that scans URLs, messages and files, scores the risk and explains the threat |
-| **CANOPY-X** | Multimodal AI for biodiversity discovery and unknown species recognition |
-| [**Ayal**](https://github.com/Tig3rsec/ayalzz) ([live](https://ayalzz.lovable.app)) | Knowledge hub for TNPSC, NEET and other exam learners |
-
 <h2 align="center">All Projects</h2>
 
 | Area | Project | What it is |
-| :-- | :-- | :-- |
+| :---: | :---: | :---: |
+| Security | [**JS-Scan**](https://github.com/Tig3rsec/JS-Scan) ([live](https://tig3rsec.github.io/JS-Scan/js-scan.html)) | JavaScript recon that extracts endpoints, secrets and cloud references, with AI triage reports |
+| Security | [**Monitor-X**](https://github.com/Tig3rsec/Monitor-X) | Windows security monitoring desktop app with AI threat detection (Python, PyQt5) |
+| Security | **CALIBRE** | Guard that scans URLs, messages and files, scores the risk and explains the threat |
+| Research | **CANOPY-X** | Multimodal AI for biodiversity discovery and unknown species recognition |
+| Education | [**Ayal**](https://github.com/Tig3rsec/ayalzz) ([live](https://ayalzz.lovable.app)) | Knowledge hub for TNPSC, NEET and other exam learners |
 | Security | **Unified AI Security Platform** | AI SOC with monitoring, pentesting and voice agent modules |
 | Security | **Security Toolkit** | Browser toolkit for security, network, password and crypto tasks |
 | Security | **Pentest / OSINT Dashboard** | Eight modules, from vulnerability scanning to SSL checks |
@@ -110,6 +105,11 @@ func main() {
 
 <h2 align="center">Intelligence</h2>
 
+<!-- GitHub trophies -->
+<div align="center">
+  <img src="https://trophy.ryglcloud.net/?username=Tig3rsec&theme=darkhub&no-frame=true&no-bg=true&column=4&margin-w=10&margin-h=10" width="100%" alt="GitHub Trophies">
+</div>
+
 <!-- Core statistics: balanced two-column row -->
 <table align="center" width="100%">
   <tr>
@@ -127,13 +127,11 @@ func main() {
   <img src="https://streak-stats.demolab.com?user=Tig3rsec&hide_border=true&background=0b0b0c&ring=a3121f&fire=a3121f&stroke=55575a&currStreakNum=d6d6d8&sideNums=d6d6d8&currStreakLabel=a3121f&sideLabels=8a8c8e&dates=55575a" width="72%" alt="GitHub Contribution Streak">
 </div>
 
+<!-- Full-width contribution graph -->
 <div align="center">
-  <strong>Hack ethically. Report responsibly.</strong>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Tig3rsec&bg_color=0b0b0c&color=d6d6d8&line=a3121f&point=d6d6d8&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Contribution Graph">
 </div>
 
-<!-- GitHub trophies -->
-<div align="center">
-  <img src="https://trophy.ryglcloud.net/?username=Tig3rsec&theme=darkhub&no-frame=true&no-bg=true&column=6&margin-w=4&margin-h=4" width="85%" alt="GitHub Trophies">
-</div>
+**Hack ethically. Report responsibly.**
 
 </div>
