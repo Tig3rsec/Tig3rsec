@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" width="100%" alt="Tig3rsec">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A3121F&center=true&vCenter=true&width=700&lines=Cybersecurity+Analyst;Ethical+Hacker;Bug+Bounty+Hunter+%7C+Security+Researcher;Anon+by+day.+Ghost+by+night." alt="Cybersecurity analyst, ethical hacker, bug bounty hunter">
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=22&pause=1000&color=A3121F&center=true&vCenter=true&width=700&lines=Cybersecurity+Analyst;Ethical+Hacker;Bug+Bounty+Hunter+%7C+Security+Researcher;Anon+by+day.+Ghost+by+night." alt="Cybersecurity analyst, ethical hacker, bug bounty hunter">
 
 ![Views](https://komarev.com/ghpvc/?username=Tig3rsec&color=6e0b14&style=for-the-badge&label=VISITORS)
 [![Followers](https://img.shields.io/github/followers/Tig3rsec?style=for-the-badge&color=161618&labelColor=6e0b14)](https://github.com/Tig3rsec)
@@ -72,20 +72,15 @@ func main() {
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-<h2 align="center">Best Work</h2>
-
-| Project | What it does |
-| :-- | :-- |
-| [**JS-Scan**](https://github.com/Tig3rsec/JS-Scan) ([live](https://tig3rsec.github.io/JS-Scan/js-scan.html)) | JavaScript recon that extracts endpoints, secrets and cloud references, with AI triage reports |
-| [**Monitor-X**](https://github.com/Tig3rsec/Monitor-X) | Windows security monitoring desktop app with AI threat detection (Python, PyQt5) |
-| **CALIBRE** | Guard that scans URLs, messages and files, scores the risk and explains the threat |
-| **CANOPY-X** | Multimodal AI for biodiversity discovery and unknown species recognition |
-| [**Ayal**](https://github.com/Tig3rsec/ayalzz) ([live](https://ayalzz.lovable.app)) | Knowledge hub for TNPSC, NEET and other exam learners |
-
 <h2 align="center">All Projects</h2>
 
 | Area | Project | What it is |
 | :-- | :-- | :-- |
+| Security | [**JS-Scan**](https://github.com/Tig3rsec/JS-Scan) ([live](https://tig3rsec.github.io/JS-Scan/js-scan.html)) | JavaScript recon that extracts endpoints, secrets and cloud references, with AI triage reports |
+| Security | [**Monitor-X**](https://github.com/Tig3rsec/Monitor-X) | Windows security monitoring desktop app with AI threat detection (Python, PyQt5) |
+| Security | **CALIBRE** | Guard that scans URLs, messages and files, scores the risk and explains the threat |
+| Research | **CANOPY-X** | Multimodal AI for biodiversity discovery and unknown species recognition |
+| Education | [**Ayal**](https://github.com/Tig3rsec/ayalzz) ([live](https://ayalzz.lovable.app)) | Knowledge hub for TNPSC, NEET and other exam learners |
 | Security | **Unified AI Security Platform** | AI SOC with monitoring, pentesting and voice agent modules |
 | Security | **Security Toolkit** | Browser toolkit for security, network, password and crypto tasks |
 | Security | **Pentest / OSINT Dashboard** | Eight modules, from vulnerability scanning to SSL checks |
